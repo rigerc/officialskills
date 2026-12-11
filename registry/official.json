@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-09T19:42:41Z",
+    "fetched_at": "2026-12-11T22:40:33Z",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md",
-    "total_skills": 868,
-    "total_publishers": 61,
+    "total_skills": 875,
+    "total_publishers": 62,
     "total_categories": 7,
-    "total_official": 868,
+    "total_official": 875,
     "total_community": 0
   },
   "publishers": [
@@ -7016,6 +7016,82 @@
       ]
     },
     {
+      "name": "PostgresAI",
+      "type": "official",
+      "skills_count": 7,
+      "skills": [
+        {
+          "section": "Official",
+          "skills_count": 7,
+          "skills": [
+            {
+              "id": "postgres-ai/postgres-hacking",
+              "name": "postgres-hacking",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking",
+              "description": "PostgreSQL C core internals, catalog/lock-mode verification, and patch development",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgres-migrations",
+              "name": "postgres-migrations",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations",
+              "description": "Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgres-operations",
+              "name": "postgres-operations",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations",
+              "description": "Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgres-query-tuning",
+              "name": "postgres-query-tuning",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning",
+              "description": "Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgres-schema-design",
+              "name": "postgres-schema-design",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design",
+              "description": "Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgres-testing",
+              "name": "postgres-testing",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing",
+              "description": "Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            },
+            {
+              "id": "postgres-ai/postgresai",
+              "name": "postgresai",
+              "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai",
+              "description": "PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups",
+              "repo": "postgres-ai/postgresai",
+              "publisher": "PostgresAI",
+              "section": "Official"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "RedHat",
       "type": "official",
       "skills_count": 4,
@@ -7776,11 +7852,11 @@
               "section": "Official"
             },
             {
-              "id": "testmu-ai/kanecli-skill",
-              "name": "kanecli-skill",
-              "url": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
+              "id": "testmu-ai/kane-cli",
+              "name": "kane-cli",
+              "url": "https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli",
               "description": "Generate and run browser tests from natural-language objectives via kane-cli",
-              "repo": "LambdaTest/agent-skills",
+              "repo": "LambdaTest/kane-cli",
               "publisher": "TestMu AI",
               "section": "Official"
             },
@@ -15064,6 +15140,69 @@
       "section": "Official"
     },
     {
+      "id": "postgres-ai/postgres-hacking",
+      "name": "postgres-hacking",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking",
+      "description": "PostgreSQL C core internals, catalog/lock-mode verification, and patch development",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgres-migrations",
+      "name": "postgres-migrations",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations",
+      "description": "Zero-downtime PostgreSQL 17-19 schema migrations, lock-safe DDL, batched backfills, and major upgrades",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgres-operations",
+      "name": "postgres-operations",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations",
+      "description": "Production PostgreSQL operations: VACUUM/autovacuum, bloat, wraparound, locks, WAL, replication, and PITR",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgres-query-tuning",
+      "name": "postgres-query-tuning",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning",
+      "description": "Diagnose and optimize slow PostgreSQL queries using EXPLAIN (ANALYZE, BUFFERS), indexes, and pg_stat_statements",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgres-schema-design",
+      "name": "postgres-schema-design",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design",
+      "description": "Design OLTP and analytical PostgreSQL schemas (keys, types, partitioning, JSONB, RLS)",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgres-testing",
+      "name": "postgres-testing",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing",
+      "description": "Verify PostgreSQL migrations, DDL lock modes, and query plans before production deployment",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
+      "id": "postgres-ai/postgresai",
+      "name": "postgresai",
+      "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai",
+      "description": "PostgresAI Monitoring v4, DuckDB SQL telemetry, and automated database checkups",
+      "repo": "postgres-ai/postgresai",
+      "publisher": "PostgresAI",
+      "section": "Official"
+    },
+    {
       "id": "redhat/cve-skillpack",
       "name": "cve-skillpack",
       "url": "https://catalog.redhat.com/en/ai/skills/detail/agentic-skill-pack-for-red-hat-customers#agent-and-skills",
@@ -15685,11 +15824,11 @@
       "section": "Official"
     },
     {
-      "id": "testmu-ai/kanecli-skill",
-      "name": "kanecli-skill",
-      "url": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
+      "id": "testmu-ai/kane-cli",
+      "name": "kane-cli",
+      "url": "https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli",
       "description": "Generate and run browser tests from natural-language objectives via kane-cli",
-      "repo": "LambdaTest/agent-skills",
+      "repo": "LambdaTest/kane-cli",
       "publisher": "TestMu AI",
       "section": "Official"
     },

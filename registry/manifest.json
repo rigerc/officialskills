@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T19:42:41Z",
-  "total_skills": 1316,
+  "generated_at": "2026-12-11T22:40:33Z",
+  "total_skills": 1373,
   "publishers": {
     "Addy Osmani": {
       "skills_count": 6,
@@ -864,13 +864,20 @@
       ]
     },
     "Community": {
-      "skills_count": 448,
+      "skills_count": 498,
       "skills": [
         {
           "id": "0design/unslop-skill",
           "name": "unslop-skill",
           "url": "https://github.com/0design/unslop-skill",
           "repo": "0design/unslop-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "57blocks/ai-security-audit",
+          "name": "ai-security-audit",
+          "url": "https://github.com/57blocks/ai-security-audit",
+          "repo": "57blocks/ai-security-audit",
           "publisher": "Community"
         },
         {
@@ -899,6 +906,20 @@
           "name": "auteur",
           "url": "https://github.com/agiwhitelist/auteur",
           "repo": "agiwhitelist/auteur",
+          "publisher": "Community"
+        },
+        {
+          "id": "ai-driven-dev/framework",
+          "name": "framework",
+          "url": "https://github.com/ai-driven-dev/framework",
+          "repo": "ai-driven-dev/framework",
+          "publisher": "Community"
+        },
+        {
+          "id": "akseolabs-seo/cinematic-ui",
+          "name": "cinematic-ui",
+          "url": "https://github.com/akseolabs-seo/cinematic-ui",
+          "repo": "akseolabs-seo/cinematic-ui",
           "publisher": "Community"
         },
         {
@@ -934,6 +955,13 @@
           "name": "anysearch",
           "url": "https://github.com/anysearch-ai/anysearch-skill/blob/main/SKILL.md",
           "repo": "anysearch-ai/anysearch-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "AThevon/genjutsu",
+          "name": "genjutsu",
+          "url": "https://github.com/AThevon/genjutsu",
+          "repo": "AThevon/genjutsu",
           "publisher": "Community"
         },
         {
@@ -1077,6 +1105,13 @@
           "publisher": "Community"
         },
         {
+          "id": "DietrichGebert/ponytail",
+          "name": "ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "repo": "DietrichGebert/ponytail",
+          "publisher": "Community"
+        },
+        {
           "id": "drogers0/github-image-upload",
           "name": "github-image-upload",
           "url": "https://github.com/drogers0/gh-image/tree/main/skills/github-image-upload",
@@ -1102,6 +1137,13 @@
           "name": "go-agent-skills",
           "url": "https://github.com/eduardo-sl/go-agent-skills",
           "repo": "eduardo-sl/go-agent-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "educlopez/ui-craft",
+          "name": "ui-craft",
+          "url": "https://github.com/educlopez/ui-craft",
+          "repo": "educlopez/ui-craft",
           "publisher": "Community"
         },
         {
@@ -1161,6 +1203,13 @@
           "publisher": "Community"
         },
         {
+          "id": "flaviomartil/herdr-jev",
+          "name": "herdr-jev",
+          "url": "https://github.com/flaviomartil/herdr-jev/tree/main/skills/herdr-jev",
+          "repo": "flaviomartil/herdr-jev",
+          "publisher": "Community"
+        },
+        {
           "id": "foryourhealth111-pixel/Vibe-Skills",
           "name": "Vibe-Skills",
           "url": "https://github.com/foryourhealth111-pixel/Vibe-Skills",
@@ -1179,6 +1228,13 @@
           "name": "fsb",
           "url": "https://github.com/fullselfbrowsing/FSB/tree/main/skills/fsb",
           "repo": "fullselfbrowsing/FSB",
+          "publisher": "Community"
+        },
+        {
+          "id": "funboy322/avoid-ai-design",
+          "name": "avoid-ai-design",
+          "url": "https://github.com/funboy322/avoid-ai-design",
+          "repo": "funboy322/avoid-ai-design",
           "publisher": "Community"
         },
         {
@@ -1221,6 +1277,13 @@
           "name": "cline-pilot",
           "url": "https://github.com/gongdear/cline-pilot",
           "repo": "gongdear/cline-pilot",
+          "publisher": "Community"
+        },
+        {
+          "id": "goodnight000/api-anything",
+          "name": "api-anything",
+          "url": "https://github.com/goodnight000/api-anything/tree/main/skills/api-anything",
+          "repo": "goodnight000/api-anything",
           "publisher": "Community"
         },
         {
@@ -1315,6 +1378,13 @@
           "publisher": "Community"
         },
         {
+          "id": "JerryLiu369/agent-web-search",
+          "name": "agent-web-search",
+          "url": "https://github.com/JerryLiu369/agent-web-search/tree/main/skills/agent-web-search",
+          "repo": "JerryLiu369/agent-web-search",
+          "publisher": "Community"
+        },
+        {
           "id": "jthack/ffuf-claude-skill",
           "name": "ffuf-claude-skill",
           "url": "https://github.com/jthack/ffuf_claude_skill",
@@ -1340,6 +1410,13 @@
           "name": "codex-collab",
           "url": "https://github.com/Kevin7Qi/codex-collab",
           "repo": "Kevin7Qi/codex-collab",
+          "publisher": "Community"
+        },
+        {
+          "id": "khasky/awesome-agent-skills",
+          "name": "awesome-agent-skills",
+          "url": "https://github.com/khasky/awesome-agent-skills",
+          "repo": "khasky/awesome-agent-skills",
           "publisher": "Community"
         },
         {
@@ -1399,10 +1476,10 @@
           "publisher": "Community"
         },
         {
-          "id": "laulauraluo/ai-code-review-triage",
-          "name": "ai-code-review-triage",
-          "url": "https://github.com/laulauraluo/ai-code-review-triage",
-          "repo": "laulauraluo/ai-code-review-triage",
+          "id": "laulauraluo/looks-good-to-ai",
+          "name": "looks-good-to-ai",
+          "url": "https://github.com/laulauraluo/looks-good-to-ai",
+          "repo": "laulauraluo/looks-good-to-ai",
           "publisher": "Community"
         },
         {
@@ -1434,10 +1511,31 @@
           "publisher": "Community"
         },
         {
+          "id": "LumioGames/LGUI",
+          "name": "LGUI",
+          "url": "https://github.com/LumioGames/LGUI",
+          "repo": "LumioGames/LGUI",
+          "publisher": "Community"
+        },
+        {
+          "id": "lusor-ai/skills",
+          "name": "skills",
+          "url": "https://github.com/lusor-ai/lusor/tree/main/skills",
+          "repo": "lusor-ai/lusor",
+          "publisher": "Community"
+        },
+        {
           "id": "Maksim-Burtsev/simple-man",
           "name": "simple-man",
           "url": "https://github.com/Maksim-Burtsev/simple-man",
           "repo": "Maksim-Burtsev/simple-man",
+          "publisher": "Community"
+        },
+        {
+          "id": "Makson179/bello",
+          "name": "bello",
+          "url": "https://github.com/Makson179/Bello/tree/main/plugins/bello",
+          "repo": "Makson179/Bello",
           "publisher": "Community"
         },
         {
@@ -1469,10 +1567,24 @@
           "publisher": "Community"
         },
         {
+          "id": "mearlhq/mearl",
+          "name": "mearl",
+          "url": "https://github.com/mearlhq/mearl/tree/main/skills/mearl",
+          "repo": "mearlhq/mearl",
+          "publisher": "Community"
+        },
+        {
           "id": "metalbear-co/skills",
           "name": "skills",
           "url": "https://github.com/metalbear-co/skills",
           "repo": "metalbear-co/skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "mintdotgg/mint-threejs-skills",
+          "name": "mint-threejs-skills",
+          "url": "https://github.com/mintdotgg/mint-threejs-skills",
+          "repo": "mintdotgg/mint-threejs-skills",
           "publisher": "Community"
         },
         {
@@ -1497,6 +1609,13 @@
           "publisher": "Community"
         },
         {
+          "id": "mostafasudo/worktree-compose",
+          "name": "worktree-compose",
+          "url": "https://github.com/mostafasudo/worktree-compose/blob/main/SKILL.md",
+          "repo": "mostafasudo/worktree-compose",
+          "publisher": "Community"
+        },
+        {
           "id": "moxno/privacyscrubber-guard",
           "name": "privacyscrubber-guard",
           "url": "https://github.com/moxno/privacyscrubber-mcp/tree/main/skills/privacyscrubber-guard",
@@ -1515,6 +1634,13 @@
           "name": "hand-drawn-diagrams",
           "url": "https://github.com/muthuishere/hand-drawn-diagrams",
           "repo": "muthuishere/hand-drawn-diagrams",
+          "publisher": "Community"
+        },
+        {
+          "id": "mvanhorn/printing-press",
+          "name": "printing-press",
+          "url": "https://github.com/mvanhorn/cli-printing-press/tree/main/skills/printing-press",
+          "repo": "mvanhorn/cli-printing-press",
           "publisher": "Community"
         },
         {
@@ -1567,6 +1693,13 @@
           "publisher": "Community"
         },
         {
+          "id": "Nimbleway/web-router",
+          "name": "web-router",
+          "url": "https://github.com/Nimbleway/webrouter/tree/main/skills/web-router",
+          "repo": "Nimbleway/webrouter",
+          "publisher": "Community"
+        },
+        {
           "id": "nodemaven/skills",
           "name": "skills",
           "url": "https://github.com/nodemaven/skills",
@@ -1578,6 +1711,13 @@
           "name": "skills",
           "url": "https://github.com/NoizAI/skills",
           "repo": "NoizAI/skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "NovaCode37/claude-security-skills",
+          "name": "claude-security-skills",
+          "url": "https://github.com/NovaCode37/claude-security-skills",
+          "repo": "NovaCode37/claude-security-skills",
           "publisher": "Community"
         },
         {
@@ -1672,6 +1812,13 @@
           "publisher": "Community"
         },
         {
+          "id": "openqodex/openqodex",
+          "name": "openqodex",
+          "url": "https://github.com/openqodex/openqodex/tree/main/skills/openqodex",
+          "repo": "openqodex/openqodex",
+          "publisher": "Community"
+        },
+        {
           "id": "orwa-mahmoud/nightshift",
           "name": "nightshift",
           "url": "https://github.com/orwa-mahmoud/nightshift",
@@ -1721,6 +1868,13 @@
           "publisher": "Community"
         },
         {
+          "id": "redhat-et/ripwire",
+          "name": "ripwire",
+          "url": "https://github.com/redhat-et/ripwire/tree/main/skills",
+          "repo": "redhat-et/ripwire",
+          "publisher": "Community"
+        },
+        {
           "id": "reliefeai/browser-relay",
           "name": "browser-relay",
           "url": "https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay",
@@ -1746,6 +1900,13 @@
           "name": "rootly-incident-responder",
           "url": "https://github.com/rootlyhq/rootly-mcp-server/blob/main/examples/skills/rootly-incident-responder.md",
           "repo": "rootlyhq/rootly-mcp-server",
+          "publisher": "Community"
+        },
+        {
+          "id": "rootsiemen/loophole-security-scan",
+          "name": "loophole-security-scan",
+          "url": "https://github.com/rootsiemen/loophole/tree/main/skills/loophole-security-scan",
+          "repo": "rootsiemen/loophole",
           "publisher": "Community"
         },
         {
@@ -1812,6 +1973,13 @@
           "publisher": "Community"
         },
         {
+          "id": "sendbird/sendbird-client-plugin",
+          "name": "sendbird-client-plugin",
+          "url": "https://github.com/sendbird/sendbird-client-plugin",
+          "repo": "sendbird/sendbird-client-plugin",
+          "publisher": "Community"
+        },
+        {
           "id": "Simon-He95/markstream-install",
           "name": "markstream-install",
           "url": "https://github.com/Simon-He95/markstream-vue/tree/main/.agents/skills/markstream-install",
@@ -1875,6 +2043,13 @@
           "publisher": "Community"
         },
         {
+          "id": "suzhe-ai/suzhe-ui",
+          "name": "suzhe-ui",
+          "url": "https://github.com/suzhe-ai/suzhe-ui/tree/main/skills/suzhe-ui",
+          "repo": "suzhe-ai/suzhe-ui",
+          "publisher": "Community"
+        },
+        {
           "id": "swiftlysingh/excalidraw-cli",
           "name": "excalidraw-cli",
           "url": "https://github.com/swiftlysingh/excalidraw-cli/tree/main/skills/excalidraw-cli",
@@ -1889,10 +2064,31 @@
           "publisher": "Community"
         },
         {
+          "id": "TencentEdgeOne/edgeone-makers-tools",
+          "name": "edgeone-makers-tools",
+          "url": "https://github.com/TencentEdgeOne/edgeone-makers-tools",
+          "repo": "TencentEdgeOne/edgeone-makers-tools",
+          "publisher": "Community"
+        },
+        {
           "id": "testdino-hq/playwright-skill",
           "name": "playwright-skill",
           "url": "https://github.com/testdino-hq/playwright-skill",
           "repo": "testdino-hq/playwright-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "testland/qa",
+          "name": "qa",
+          "url": "https://github.com/testland/qa",
+          "repo": "testland/qa",
+          "publisher": "Community"
+        },
+        {
+          "id": "TestSprite/testsprite-verify",
+          "name": "testsprite-verify",
+          "url": "https://github.com/TestSprite/testsprite-cli/blob/main/skills/testsprite-verify.skill.md",
+          "repo": "TestSprite/testsprite-cli",
           "publisher": "Community"
         },
         {
@@ -1907,6 +2103,13 @@
           "name": "app-store-preflight-skills",
           "url": "https://github.com/truongduy2611/app-store-preflight-skills",
           "repo": "truongduy2611/app-store-preflight-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "trustabl/trustabl-scan",
+          "name": "trustabl-scan",
+          "url": "https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan",
+          "repo": "trustabl/agent-reliability-analyzer",
           "publisher": "Community"
         },
         {
@@ -1956,6 +2159,13 @@
           "name": "kilo-kit-mcp",
           "url": "https://github.com/VoDaiLocz/kilo-kit-mcp",
           "repo": "VoDaiLocz/kilo-kit-mcp",
+          "publisher": "Community"
+        },
+        {
+          "id": "wasp-lang/wasp-agent-plugins",
+          "name": "wasp-agent-plugins",
+          "url": "https://github.com/wasp-lang/wasp-agent-plugins",
+          "repo": "wasp-lang/wasp-agent-plugins",
           "publisher": "Community"
         },
         {
@@ -2113,6 +2323,13 @@
           "publisher": "Community"
         },
         {
+          "id": "eph5xx/tweakidea",
+          "name": "tweakidea",
+          "url": "https://github.com/eph5xx/tweakidea",
+          "repo": "eph5xx/tweakidea",
+          "publisher": "Community"
+        },
+        {
           "id": "EveryInc/charlie-cfo-skill",
           "name": "charlie-cfo-skill",
           "url": "https://github.com/EveryInc/charlie-cfo-skill",
@@ -2176,6 +2393,20 @@
           "publisher": "Community"
         },
         {
+          "id": "Heyvhuang/coordinator",
+          "name": "coordinator",
+          "url": "https://github.com/Heyvhuang/copybook-skills/tree/main/standalone/coordinator",
+          "repo": "Heyvhuang/copybook-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "humanpen/humanpen-skill",
+          "name": "humanpen-skill",
+          "url": "https://github.com/humanpen/humanpen-skill",
+          "repo": "humanpen/humanpen-skill",
+          "publisher": "Community"
+        },
+        {
           "id": "JimmySadek/video-fetcher-to-markdown",
           "name": "video-fetcher-to-markdown",
           "url": "https://github.com/JimmySadek/video-fetcher-to-markdown",
@@ -2222,6 +2453,13 @@
           "name": "foreign-academic-translator",
           "url": "https://github.com/Koloyaaa/academic-translation-toolkit",
           "repo": "Koloyaaa/academic-translation-toolkit",
+          "publisher": "Community"
+        },
+        {
+          "id": "Krocean/PPHTML-BD",
+          "name": "PPHTML-BD",
+          "url": "https://github.com/Krocean/PPHTML-BD",
+          "repo": "Krocean/PPHTML-BD",
           "publisher": "Community"
         },
         {
@@ -2456,6 +2694,13 @@
           "publisher": "Community"
         },
         {
+          "id": "taskade/mcp",
+          "name": "mcp",
+          "url": "https://github.com/taskade/mcp",
+          "repo": "taskade/mcp",
+          "publisher": "Community"
+        },
+        {
           "id": "teableio/teable-assistant-ops",
           "name": "teable-assistant-ops",
           "url": "https://github.com/teableio/agent-skills/tree/main/skills/teable-assistant-ops",
@@ -2589,6 +2834,13 @@
           "publisher": "Community"
         },
         {
+          "id": "akseolabs-seo/seo-coach",
+          "name": "seo-coach",
+          "url": "https://github.com/akseolabs-seo/seo-coach",
+          "repo": "akseolabs-seo/seo-coach",
+          "publisher": "Community"
+        },
+        {
           "id": "appeeky/aso-skills",
           "name": "aso-skills",
           "url": "https://github.com/appeeky/aso-skills",
@@ -2614,6 +2866,13 @@
           "name": "humanizer",
           "url": "https://github.com/blader/humanizer",
           "repo": "blader/humanizer",
+          "publisher": "Community"
+        },
+        {
+          "id": "bmz404/ReelCue",
+          "name": "ReelCue",
+          "url": "https://github.com/bmz404/ReelCue",
+          "repo": "bmz404/ReelCue",
           "publisher": "Community"
         },
         {
@@ -2904,6 +3163,13 @@
           "publisher": "Community"
         },
         {
+          "id": "Melvynx/video-agent-skills",
+          "name": "video-agent-skills",
+          "url": "https://github.com/Melvynx/video-agent-skills",
+          "repo": "Melvynx/video-agent-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "MohamedAbdallah-14/unslop",
           "name": "unslop",
           "url": "https://github.com/MohamedAbdallah-14/unslop",
@@ -2964,6 +3230,13 @@
           "name": "multi-source-search",
           "url": "https://github.com/sandbaseai/sandbase-skills/tree/main/research/multi-source-search",
           "repo": "sandbaseai/sandbase-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "ScrapeAtlas/social-media-agent-skills",
+          "name": "social-media-agent-skills",
+          "url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+          "repo": "ScrapeAtlas/social-media-agent-skills",
           "publisher": "Community"
         },
         {
@@ -3142,6 +3415,20 @@
           "publisher": "Community"
         },
         {
+          "id": "awesome-aeco/awesome-aeco",
+          "name": "awesome-aeco",
+          "url": "https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco",
+          "repo": "awesome-aeco/Awesome-AECO",
+          "publisher": "Community"
+        },
+        {
+          "id": "Azhi-ss/academic-figure-skills",
+          "name": "academic-figure-skills",
+          "url": "https://github.com/Azhi-ss/academic-figure-skills",
+          "repo": "Azhi-ss/academic-figure-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "BehiSecc/vibesec",
           "name": "vibesec",
           "url": "https://github.com/BehiSecc/VibeSec-Skill",
@@ -3160,6 +3447,13 @@
           "name": "bloom",
           "url": "https://github.com/bloom-directory/bloom/tree/master/plugins/bloom/skills/bloom",
           "repo": "bloom-directory/bloom",
+          "publisher": "Community"
+        },
+        {
+          "id": "c2g-dev/city2graph",
+          "name": "city2graph",
+          "url": "https://github.com/c2g-dev/city2graph/tree/main/skills/city2graph",
+          "repo": "c2g-dev/city2graph",
           "publisher": "Community"
         },
         {
@@ -3279,6 +3573,13 @@
           "name": "helius-skills",
           "url": "https://github.com/helius-labs/core-ai/tree/main/helius-skills",
           "repo": "helius-labs/core-ai",
+          "publisher": "Community"
+        },
+        {
+          "id": "Hithink-Tech-Org/ThsFund-Skill",
+          "name": "ThsFund-Skill",
+          "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
+          "repo": "Hithink-Tech-Org/ThsFund-Skill",
           "publisher": "Community"
         },
         {
@@ -3436,6 +3737,13 @@
           "publisher": "Community"
         },
         {
+          "id": "nospicyplease/amazon-ppc-advanced-skills",
+          "name": "amazon-ppc-advanced-skills",
+          "url": "https://github.com/nospicyplease/amazon-ppc-advanced-skills",
+          "repo": "nospicyplease/amazon-ppc-advanced-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "NotMyself/claude-win11-speckit-update-skill",
           "name": "claude-win11-speckit-update-skill",
           "url": "https://github.com/NotMyself/claude-win11-speckit-update-skill",
@@ -3475,6 +3783,13 @@
           "name": "video-router",
           "url": "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router",
           "repo": "Orkas-AI/Orkas-VideoStudio",
+          "publisher": "Community"
+        },
+        {
+          "id": "ouxxyy/ouba-classmate",
+          "name": "ouba-classmate",
+          "url": "https://github.com/ouxxyy/ouba-classmate",
+          "repo": "ouxxyy/ouba-classmate",
           "publisher": "Community"
         },
         {
@@ -3618,6 +3933,20 @@
           "publisher": "Community"
         },
         {
+          "id": "watchingyourback1/ai-video-pricing",
+          "name": "ai-video-pricing",
+          "url": "https://github.com/watchingyourback1/ai-video-pricing-index/tree/main/skills/ai-video-pricing",
+          "repo": "watchingyourback1/ai-video-pricing-index",
+          "publisher": "Community"
+        },
+        {
+          "id": "wedsamuel1230/embedded-engineering-skills",
+          "name": "embedded-engineering-skills",
+          "url": "https://github.com/wedsamuel1230/embedded-engineering-skills",
+          "repo": "wedsamuel1230/embedded-engineering-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "wiltodelta/remove-ai-watermarks",
           "name": "remove-ai-watermarks",
           "url": "https://github.com/wiltodelta/remove-ai-watermarks/tree/main/skills/remove-ai-watermarks",
@@ -3688,6 +4017,13 @@
           "publisher": "Community"
         },
         {
+          "id": "cocoindex-io/ccc",
+          "name": "ccc",
+          "url": "https://github.com/cocoindex-io/cocoindex-code/tree/main/skills/ccc",
+          "repo": "cocoindex-io/cocoindex-code",
+          "publisher": "Community"
+        },
+        {
           "id": "dankofly/perfectify",
           "name": "perfectify",
           "url": "https://github.com/dankofly/perfectify",
@@ -3720,6 +4056,13 @@
           "name": "skills-janitor",
           "url": "https://github.com/khendzel/skills-janitor",
           "repo": "khendzel/skills-janitor",
+          "publisher": "Community"
+        },
+        {
+          "id": "Memories-ai-labs/Luci-skills",
+          "name": "Luci-skills",
+          "url": "https://github.com/Memories-ai-labs/Luci-skills",
+          "repo": "Memories-ai-labs/Luci-skills",
           "publisher": "Community"
         },
         {
@@ -3986,6 +4329,13 @@
           "name": "penthera",
           "url": "https://github.com/danoszz/penthera/tree/main/skills/penthera",
           "repo": "danoszz/penthera",
+          "publisher": "Community"
+        },
+        {
+          "id": "samvallad33/vestige-guardrails",
+          "name": "vestige-guardrails",
+          "url": "https://github.com/samvallad33/vestige/tree/main/skills/vestige-guardrails",
+          "repo": "samvallad33/vestige",
           "publisher": "Community"
         },
         {
@@ -8349,6 +8699,60 @@
         }
       ]
     },
+    "PostgresAI": {
+      "skills_count": 7,
+      "skills": [
+        {
+          "id": "postgres-ai/postgres-hacking",
+          "name": "postgres-hacking",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-hacking",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgres-migrations",
+          "name": "postgres-migrations",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-migrations",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgres-operations",
+          "name": "postgres-operations",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-operations",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgres-query-tuning",
+          "name": "postgres-query-tuning",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-query-tuning",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgres-schema-design",
+          "name": "postgres-schema-design",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-schema-design",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgres-testing",
+          "name": "postgres-testing",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgres-testing",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        },
+        {
+          "id": "postgres-ai/postgresai",
+          "name": "postgresai",
+          "url": "https://github.com/postgres-ai/postgresai/tree/main/skills/postgresai",
+          "repo": "postgres-ai/postgresai",
+          "publisher": "PostgresAI"
+        }
+      ]
+    },
     "RedHat": {
       "skills_count": 4,
       "skills": [
@@ -8886,10 +9290,10 @@
           "publisher": "TestMu AI"
         },
         {
-          "id": "testmu-ai/kanecli-skill",
-          "name": "kanecli-skill",
-          "url": "https://github.com/LambdaTest/agent-skills/tree/main/kanecli-skill",
-          "repo": "LambdaTest/agent-skills",
+          "id": "testmu-ai/kane-cli",
+          "name": "kane-cli",
+          "url": "https://github.com/LambdaTest/kane-cli/tree/main/.agents/skills/kane-cli",
+          "repo": "LambdaTest/kane-cli",
           "publisher": "TestMu AI"
         },
         {
