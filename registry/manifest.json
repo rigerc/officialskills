@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T22:40:33Z",
-  "total_skills": 1373,
+  "generated_at": "2026-12-13T20:37:50Z",
+  "total_skills": 1403,
   "publishers": {
     "Addy Osmani": {
       "skills_count": 6,
@@ -864,13 +864,20 @@
       ]
     },
     "Community": {
-      "skills_count": 498,
+      "skills_count": 528,
       "skills": [
         {
           "id": "0design/unslop-skill",
           "name": "unslop-skill",
           "url": "https://github.com/0design/unslop-skill",
           "repo": "0design/unslop-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "441777523/setup-gemini-hub",
+          "name": "setup-gemini-hub",
+          "url": "https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub",
+          "repo": "441777523/gemini-local-master-hub",
           "publisher": "Community"
         },
         {
@@ -1025,6 +1032,13 @@
           "name": "capgo-skills",
           "url": "https://github.com/Cap-go/capgo-skills",
           "repo": "Cap-go/capgo-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "caru-ini/stack-diagram",
+          "name": "stack-diagram",
+          "url": "https://github.com/caru-ini/stack-diagram",
+          "repo": "caru-ini/stack-diagram",
           "publisher": "Community"
         },
         {
@@ -1427,6 +1441,13 @@
           "publisher": "Community"
         },
         {
+          "id": "komako-workshop/stringers",
+          "name": "stringers",
+          "url": "https://github.com/komako-workshop/stringers/tree/main/skills/stringers",
+          "repo": "komako-workshop/stringers",
+          "publisher": "Community"
+        },
+        {
           "id": "krisyangdev/motionboard",
           "name": "motionboard",
           "url": "https://github.com/krisyangdev/motionboard/tree/main/skills/motionboard",
@@ -1487,6 +1508,13 @@
           "name": "taste-skill",
           "url": "https://github.com/Leonxlnx/taste-skill",
           "repo": "Leonxlnx/taste-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "LeoStehlik/no-slop-ui",
+          "name": "no-slop-ui",
+          "url": "https://github.com/LeoStehlik/no-slop-ui",
+          "repo": "LeoStehlik/no-slop-ui",
           "publisher": "Community"
         },
         {
@@ -1578,6 +1606,13 @@
           "name": "skills",
           "url": "https://github.com/metalbear-co/skills",
           "repo": "metalbear-co/skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "mikaozhao-dot/hardfence",
+          "name": "hardfence",
+          "url": "https://github.com/mikaozhao-dot/hardfence",
+          "repo": "mikaozhao-dot/hardfence",
           "publisher": "Community"
         },
         {
@@ -1690,6 +1725,13 @@
           "name": "ui-ux-pro-max-skill",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
           "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "nia-teams/agent-bridge",
+          "name": "agent-bridge",
+          "url": "https://github.com/nia-teams/agent-bridge",
+          "repo": "nia-teams/agent-bridge",
           "publisher": "Community"
         },
         {
@@ -1896,6 +1938,13 @@
           "publisher": "Community"
         },
         {
+          "id": "romene-dev/echo",
+          "name": "echo",
+          "url": "https://github.com/romene-dev/echo",
+          "repo": "romene-dev/echo",
+          "publisher": "Community"
+        },
+        {
           "id": "Rootly-AI-Labs/rootly-incident-responder",
           "name": "rootly-incident-responder",
           "url": "https://github.com/rootlyhq/rootly-mcp-server/blob/main/examples/skills/rootly-incident-responder.md",
@@ -1977,6 +2026,13 @@
           "name": "sendbird-client-plugin",
           "url": "https://github.com/sendbird/sendbird-client-plugin",
           "repo": "sendbird/sendbird-client-plugin",
+          "publisher": "Community"
+        },
+        {
+          "id": "signerlabs/shipswift-skills",
+          "name": "shipswift-skills",
+          "url": "https://github.com/signerlabs/shipswift-skills",
+          "repo": "signerlabs/shipswift-skills",
           "publisher": "Community"
         },
         {
@@ -2099,6 +2155,13 @@
           "publisher": "Community"
         },
         {
+          "id": "TranNhatPhi/ptechstack",
+          "name": "ptechstack",
+          "url": "https://github.com/TranNhatPhi/ptechstack",
+          "repo": "TranNhatPhi/ptechstack",
+          "publisher": "Community"
+        },
+        {
           "id": "truongduy2611/app-store-preflight-skills",
           "name": "app-store-preflight-skills",
           "url": "https://github.com/truongduy2611/app-store-preflight-skills",
@@ -2218,6 +2281,13 @@
           "publisher": "Community"
         },
         {
+          "id": "AlphaMao1/AlphaMao_Skills",
+          "name": "AlphaMao_Skills",
+          "url": "https://github.com/AlphaMao1/AlphaMao_Skills",
+          "repo": "AlphaMao1/AlphaMao_Skills",
+          "publisher": "Community"
+        },
+        {
           "id": "arifszn/slide-wright",
           "name": "slide-wright",
           "url": "https://github.com/arifszn/slide-wright",
@@ -2323,6 +2393,13 @@
           "publisher": "Community"
         },
         {
+          "id": "emrekgn/tailored-resume",
+          "name": "tailored-resume",
+          "url": "https://github.com/emrekgn/tailored-resume-skill",
+          "repo": "emrekgn/tailored-resume-skill",
+          "publisher": "Community"
+        },
+        {
           "id": "eph5xx/tweakidea",
           "name": "tweakidea",
           "url": "https://github.com/eph5xx/tweakidea",
@@ -2407,10 +2484,24 @@
           "publisher": "Community"
         },
         {
+          "id": "JasperLin2333/yuanxing",
+          "name": "yuanxing",
+          "url": "https://github.com/JasperLin2333/yuanxing",
+          "repo": "JasperLin2333/yuanxing",
+          "publisher": "Community"
+        },
+        {
           "id": "JimmySadek/video-fetcher-to-markdown",
           "name": "video-fetcher-to-markdown",
           "url": "https://github.com/JimmySadek/video-fetcher-to-markdown",
           "repo": "JimmySadek/video-fetcher-to-markdown",
+          "publisher": "Community"
+        },
+        {
+          "id": "jordan-gibbs/prosode",
+          "name": "prosode",
+          "url": "https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md",
+          "repo": "jordan-gibbs/prosode",
           "publisher": "Community"
         },
         {
@@ -2785,6 +2876,13 @@
           "publisher": "Community"
         },
         {
+          "id": "A7s-AI/a7s-analytics",
+          "name": "a7s-analytics",
+          "url": "https://github.com/A7s-AI/a7s/tree/main/skills/a7s-analytics",
+          "repo": "A7s-AI/a7s",
+          "publisher": "Community"
+        },
+        {
           "id": "aaron-he-zhu/aaron-marketing-skills",
           "name": "aaron-marketing-skills",
           "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
@@ -2922,6 +3020,13 @@
           "name": "skills",
           "url": "https://github.com/coupler-io/skills",
           "repo": "coupler-io/skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "danfeistar/house-skills-kit",
+          "name": "house-skills-kit",
+          "url": "https://github.com/danfeistar/house-skills-kit",
+          "repo": "danfeistar/house-skills-kit",
           "publisher": "Community"
         },
         {
@@ -3205,6 +3310,13 @@
           "publisher": "Community"
         },
         {
+          "id": "PopostAI/popost",
+          "name": "popost",
+          "url": "https://github.com/PopostAI/popost/tree/main/skills/popost",
+          "repo": "PopostAI/popost",
+          "publisher": "Community"
+        },
+        {
           "id": "posteyai/skills",
           "name": "skills",
           "url": "https://github.com/posteyai/skills",
@@ -3310,6 +3422,13 @@
           "publisher": "Community"
         },
         {
+          "id": "Virlo-AI/openshortform",
+          "name": "openshortform",
+          "url": "https://github.com/Virlo-AI/openshortform",
+          "repo": "Virlo-AI/openshortform",
+          "publisher": "Community"
+        },
+        {
           "id": "Vladimir-Human/humanizer-ru",
           "name": "humanizer-ru",
           "url": "https://github.com/Vladimir-Human/humanizer-ru",
@@ -3391,6 +3510,13 @@
           "name": "vibe-creating-skill",
           "url": "https://github.com/Alisa0808/vibe-creating-skill",
           "repo": "Alisa0808/vibe-creating-skill",
+          "publisher": "Community"
+        },
+        {
+          "id": "AlphaMao1/AlphaMao-technology-mapping",
+          "name": "AlphaMao-technology-mapping",
+          "url": "https://github.com/AlphaMao1/AlphaMao-technology-mapping",
+          "repo": "AlphaMao1/AlphaMao-technology-mapping",
           "publisher": "Community"
         },
         {
@@ -3513,6 +3639,13 @@
           "publisher": "Community"
         },
         {
+          "id": "felipealvarenga/fintech-skills",
+          "name": "fintech-skills",
+          "url": "https://github.com/felipealvarenga/fintech-skills",
+          "repo": "felipealvarenga/fintech-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "frmoretto/clarity-gate",
           "name": "clarity-gate",
           "url": "https://github.com/frmoretto/clarity-gate",
@@ -3625,10 +3758,24 @@
           "publisher": "Community"
         },
         {
+          "id": "initMAX/zabbix-ai-skills",
+          "name": "zabbix-ai-skills",
+          "url": "https://github.com/initMAX/zabbix-ai-skills",
+          "repo": "initMAX/zabbix-ai-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "jgsystemsconsulting/jgs-se-knowledge-packs",
           "name": "jgs-se-knowledge-packs",
           "url": "https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs",
           "repo": "jgsystemsconsulting/jgs-se-knowledge-packs",
+          "publisher": "Community"
+        },
+        {
+          "id": "JunLin615/optical-design",
+          "name": "optical-design",
+          "url": "https://github.com/JunLin615/os-optics-kit/tree/main/skills/optical-design",
+          "repo": "JunLin615/os-optics-kit",
           "publisher": "Community"
         },
         {
@@ -3650,6 +3797,13 @@
           "name": "genealogy-research-recipes",
           "url": "https://github.com/Kinprove/genealogy-research-recipes",
           "repo": "Kinprove/genealogy-research-recipes",
+          "publisher": "Community"
+        },
+        {
+          "id": "komako-workshop/digital-oracle",
+          "name": "digital-oracle",
+          "url": "https://github.com/komako-workshop/digital-oracle",
+          "repo": "komako-workshop/digital-oracle",
           "publisher": "Community"
         },
         {
@@ -3706,6 +3860,13 @@
           "name": "vn-law-check",
           "url": "https://github.com/mhfed/vn-law-check",
           "repo": "mhfed/vn-law-check",
+          "publisher": "Community"
+        },
+        {
+          "id": "midasmatterhorn/artcraft-skills",
+          "name": "artcraft-skills",
+          "url": "https://github.com/midasmatterhorn/artcraft-skills",
+          "repo": "midasmatterhorn/artcraft-skills",
           "publisher": "Community"
         },
         {
@@ -3814,6 +3975,20 @@
           "publisher": "Community"
         },
         {
+          "id": "pihu26112005/ghibli-stickman-story",
+          "name": "ghibli-stickman-story",
+          "url": "https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/168-ai-ghibli-stickman-story",
+          "repo": "pihu26112005/claude-editing-skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "pihu26112005/one-take-ink-story",
+          "name": "one-take-ink-story",
+          "url": "https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story",
+          "repo": "pihu26112005/claude-editing-skills",
+          "publisher": "Community"
+        },
+        {
           "id": "prompt-security/clawsec",
           "name": "clawsec",
           "url": "https://github.com/prompt-security/clawsec",
@@ -3881,6 +4056,20 @@
           "name": "ru-text",
           "url": "https://github.com/talkstream/ru-text",
           "repo": "talkstream/ru-text",
+          "publisher": "Community"
+        },
+        {
+          "id": "tasteray/elicitation",
+          "name": "elicitation",
+          "url": "https://github.com/tasteray/skills/tree/main/elicitation",
+          "repo": "tasteray/skills",
+          "publisher": "Community"
+        },
+        {
+          "id": "tasteray/recommendations",
+          "name": "recommendations",
+          "url": "https://github.com/tasteray/skills/tree/main/recommendations",
+          "repo": "tasteray/skills",
           "publisher": "Community"
         },
         {
@@ -4003,6 +4192,13 @@
           "publisher": "Community"
         },
         {
+          "id": "avalonreset/cto-legends",
+          "name": "cto-legends",
+          "url": "https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md",
+          "repo": "avalonreset/cto-legends",
+          "publisher": "Community"
+        },
+        {
           "id": "awrshift/agent-memory-kit",
           "name": "agent-memory-kit",
           "url": "https://github.com/awrshift/agent-memory-kit",
@@ -4066,6 +4262,13 @@
           "publisher": "Community"
         },
         {
+          "id": "muqsitnawaz/mq",
+          "name": "mq",
+          "url": "https://github.com/muqsitnawaz/mq/tree/main/skills/mq",
+          "repo": "muqsitnawaz/mq",
+          "publisher": "Community"
+        },
+        {
           "id": "muratcankoylan/context-compression",
           "name": "context-compression",
           "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/context-compression",
@@ -4119,6 +4322,13 @@
           "name": "tool-design",
           "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/tree/main/skills/tool-design",
           "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+          "publisher": "Community"
+        },
+        {
+          "id": "NB-Corp/gpt-with-taste",
+          "name": "gpt-with-taste",
+          "url": "https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste",
+          "repo": "NB-Corp/gpt-with-taste",
           "publisher": "Community"
         },
         {

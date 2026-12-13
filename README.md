@@ -10,10 +10,10 @@ Parses the [awesome-agent-skills](https://github.com/VoltAgent/awesome-agent-ski
 
 <!-- REGISTRY_STATS -->
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=last+run&message=2026-12-11T22%3A40%3A13Z&color=blue&style=flat" alt="Last run">
-  <img src="https://img.shields.io/static/v1?label=last+change&message=2026-12-11T22%3A40%3A33Z&color=informational&style=flat" alt="Last change">
+  <img src="https://img.shields.io/static/v1?label=last+run&message=2026-12-13T20%3A37%3A35Z&color=blue&style=flat" alt="Last run">
+  <img src="https://img.shields.io/static/v1?label=last+change&message=2026-12-13T20%3A37%3A50Z&color=informational&style=flat" alt="Last change">
   <img src="https://img.shields.io/static/v1?label=publishers&message=63&color=orange&style=flat" alt="Publishers">
-  <img src="https://img.shields.io/static/v1?label=skills&message=1373&color=green&style=flat" alt="Skills">
+  <img src="https://img.shields.io/static/v1?label=skills&message=1403&color=green&style=flat" alt="Skills">
 </p>
 <!-- /REGISTRY_STATS -->
 
