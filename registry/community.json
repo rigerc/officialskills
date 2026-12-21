@@ -1,22 +1,22 @@
 {
   "meta": {
-    "fetched_at": "2026-12-19T11:14:50Z",
+    "fetched_at": "2026-12-21T13:50:32Z",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md",
-    "total_skills": 528,
+    "total_skills": 564,
     "total_publishers": 1,
     "total_categories": 7,
     "total_official": 0,
-    "total_community": 528
+    "total_community": 564
   },
   "publishers": [
     {
       "name": "Community",
       "type": "community",
-      "skills_count": 528,
+      "skills_count": 564,
       "skills": [
         {
           "section": "Development and Testing",
-          "skills_count": 201,
+          "skills_count": 217,
           "skills": [
             {
               "id": "0design/unslop-skill",
@@ -208,6 +208,15 @@
               "section": "Development and Testing"
             },
             {
+              "id": "bklit/bklit-ui",
+              "name": "bklit-ui",
+              "url": "https://github.com/bklit/bklit-ui/tree/main/skills",
+              "description": "Build, theme and migrate animated React charts with Bklit UI",
+              "repo": "bklit/bklit-ui",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "browser-act/browser-act",
               "name": "browser-act",
               "url": "https://github.com/browser-act/skills/tree/main/browser-act",
@@ -298,6 +307,15 @@
               "section": "Development and Testing"
             },
             {
+              "id": "Correr-Zhou/code2image-master",
+              "name": "code2image-master",
+              "url": "https://github.com/Correr-Zhou/code2image-master",
+              "description": "Turn prompts into high-quality, editable artwork drawn with code",
+              "repo": "Correr-Zhou/code2image-master",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "csthink/dashmotion",
               "name": "dashmotion",
               "url": "https://github.com/csthink/dashmotion/tree/main/skills/dashmotion",
@@ -339,6 +357,15 @@
               "url": "https://github.com/dembrandt/dembrandt-skills",
               "description": "UX and design system skills: hierarchy, typography, accessibility, interactions",
               "repo": "dembrandt/dembrandt-skills",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "Derrors/iphone-control",
+              "name": "iphone-control",
+              "url": "https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control",
+              "description": "Control real iPhones and iPads over USB or Wi-Fi",
+              "repo": "Derrors/iphone-control",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -598,7 +625,7 @@
               "id": "hermes-labs-ai/lintlang",
               "name": "lintlang",
               "url": "https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md",
-              "description": "Lint agent instructions for ambiguous tools and missing bounds",
+              "description": "Find conflicting agent instructions and unbounded retries before runtime",
               "repo": "hermes-labs-ai/lintlang",
               "publisher": "Community",
               "section": "Development and Testing"
@@ -607,7 +634,7 @@
               "id": "hermes-labs-ai/little-canary",
               "name": "little-canary",
               "url": "https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md",
-              "description": "Screen inbound text with a sacrificial canary",
+              "description": "Screen untrusted text for prompt injection before the primary model",
               "repo": "hermes-labs-ai/little-canary",
               "publisher": "Community",
               "section": "Development and Testing"
@@ -676,6 +703,33 @@
               "section": "Development and Testing"
             },
             {
+              "id": "ivan-magda/mobile-design-skills",
+              "name": "mobile-design-skills",
+              "url": "https://github.com/ivan-magda/mobile-design-skills",
+              "description": "Platform-native iOS and Android UI design that doesn't look AI-generated",
+              "repo": "ivan-magda/mobile-design-skills",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "ivan-magda/swift-security-skill",
+              "name": "swift-security-skill",
+              "url": "https://github.com/ivan-magda/swift-security-skill/tree/main/swift-security-expert",
+              "description": "Keychain, biometrics, CryptoKit and Secure Enclave for Apple platforms",
+              "repo": "ivan-magda/swift-security-skill",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "IvanRublev/qa-signoff",
+              "name": "qa-signoff",
+              "url": "https://github.com/IvanRublev/qa-signoff",
+              "description": "Playwright regression tests for heavy multi-role, multi-device web apps",
+              "repo": "IvanRublev/qa-signoff",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "izzzzzi/assh",
               "name": "assh",
               "url": "https://github.com/izzzzzi/agent-assh/tree/main/skills/assh",
@@ -739,11 +793,11 @@
               "section": "Development and Testing"
             },
             {
-              "id": "khasky/awesome-agent-skills",
-              "name": "awesome-agent-skills",
-              "url": "https://github.com/khasky/awesome-agent-skills",
+              "id": "khasky/agent-skills",
+              "name": "agent-skills",
+              "url": "https://github.com/khasky/agent-skills",
               "description": "50 skills for code review, audits, testing, debugging and git",
-              "repo": "khasky/awesome-agent-skills",
+              "repo": "khasky/agent-skills",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -753,6 +807,15 @@
               "url": "https://github.com/KhazP/vibe-coding-prompt-template",
               "description": "Plan MVPs into PRD, tech design, and AGENTS.md",
               "repo": "KhazP/vibe-coding-prompt-template",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "komako-workshop/find-design-skills",
+              "name": "find-design-skills",
+              "url": "https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills",
+              "description": "Search and compare 800+ tested open-source design skills",
+              "repo": "komako-workshop/awesome-tested-design-skills",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -892,11 +955,29 @@
               "section": "Development and Testing"
             },
             {
+              "id": "LumioGames/vibe-game-publishing",
+              "name": "vibe-game-publishing",
+              "url": "https://github.com/LumioGames/vibe-game-publishing",
+              "description": "Plan indie game launches across 20 global platforms",
+              "repo": "LumioGames/vibe-game-publishing",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "lusor-ai/skills",
               "name": "skills",
               "url": "https://github.com/lusor-ai/lusor/tree/main/skills",
               "description": "Phone app skills for agents on real iPhone and Android",
               "repo": "lusor-ai/lusor",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "magicuidesign/magic-ui",
+              "name": "magic-ui",
+              "url": "https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui",
+              "description": "Build animated React and Tailwind UIs with Magic UI",
+              "repo": "magicuidesign/magicui",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -960,6 +1041,15 @@
               "url": "https://github.com/mearlhq/mearl/tree/main/skills/mearl",
               "description": "Automate logged-in Chrome, live-mock APIs, control desktop and mobile",
               "repo": "mearlhq/mearl",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "meta-quest/agentic-tools",
+              "name": "agentic-tools",
+              "url": "https://github.com/meta-quest/agentic-tools",
+              "description": "44 Meta Quest and Horizon OS skills with metavr CLI",
+              "repo": "meta-quest/agentic-tools",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -1315,6 +1405,15 @@
               "section": "Development and Testing"
             },
             {
+              "id": "ParthJadhav/ios-marketing-capture",
+              "name": "ios-marketing-capture",
+              "url": "https://github.com/ParthJadhav/ios-marketing-capture",
+              "description": "Captures localized SwiftUI screenshots with seeded demo data",
+              "repo": "ParthJadhav/ios-marketing-capture",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "plasma-ai/fractal",
               "name": "fractal",
               "url": "https://github.com/plasma-ai/fractal/tree/main/fractal/skills/fractal",
@@ -1329,6 +1428,15 @@
               "url": "https://github.com/prisma/skills",
               "description": "Official Prisma skills: ORM, Postgres, Compute and migrations",
               "repo": "prisma/skills",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "Qovery/qovery-skills",
+              "name": "qovery-skills",
+              "url": "https://github.com/Qovery/qovery-skills",
+              "description": "Deploy and troubleshoot Kubernetes apps in your cloud with Qovery",
+              "repo": "Qovery/qovery-skills",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -1360,6 +1468,15 @@
               "section": "Development and Testing"
             },
             {
+              "id": "RaphaelAI-OpenLab/og-social-card-audit",
+              "name": "og-social-card-audit",
+              "url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit",
+              "description": "Audit OpenGraph and Twitter cards, favicons and LCP images offline",
+              "repo": "RaphaelAI-OpenLab/raphael-agent-skills",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "redhat-et/ripwire",
               "name": "ripwire",
               "url": "https://github.com/redhat-et/ripwire/tree/main/skills",
@@ -1374,6 +1491,15 @@
               "url": "https://github.com/reliefeai/browser-relay/tree/v1.4.1/skills/browser-relay",
               "description": "Control an existing logged-in Chrome without stealing focus",
               "repo": "reliefeai/browser-relay",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "revylai/revyl-cli",
+              "name": "revyl-cli",
+              "url": "https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli",
+              "description": "Run and verify apps on cloud iOS and Android devices",
+              "repo": "RevylAI/revyl-cli",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -1774,6 +1900,15 @@
               "section": "Development and Testing"
             },
             {
+              "id": "websanya/drawio-diagrams",
+              "name": "drawio-diagrams",
+              "url": "https://github.com/websanya/drawio-diagrams",
+              "description": "Editable .drawio diagrams with orthogonal routing and native export",
+              "repo": "websanya/drawio-diagrams",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
               "id": "wendylabsinc/claude-skills",
               "name": "claude-skills",
               "url": "https://github.com/wendylabsinc/claude-skills",
@@ -1797,6 +1932,15 @@
               "url": "https://github.com/wrsmith108/varlock-claude-skill",
               "description": "Secure environment variable management ensuring secrets are never exposed in Claude sessions, terminals, logs, or git commits",
               "repo": "wrsmith108/varlock-claude-skill",
+              "publisher": "Community",
+              "section": "Development and Testing"
+            },
+            {
+              "id": "yinnho/diting",
+              "name": "diting",
+              "url": "https://github.com/yinnho/diting",
+              "description": "Rust web engine for agents: rendering, search, extraction, no Chromium",
+              "repo": "yinnho/diting",
               "publisher": "Community",
               "section": "Development and Testing"
             },
@@ -1831,7 +1975,7 @@
         },
         {
           "section": "Productivity and Collaboration",
-          "skills_count": 86,
+          "skills_count": 87,
           "skills": [
             {
               "id": "777genius/agent-notifications",
@@ -2100,6 +2244,15 @@
               "url": "https://github.com/humanpen/humanpen-skill",
               "description": "Rewrite DOCX/PPTX in place, incl. Arabic",
               "repo": "humanpen/humanpen-skill",
+              "publisher": "Community",
+              "section": "Productivity and Collaboration"
+            },
+            {
+              "id": "huytieu/COG-second-brain",
+              "name": "COG-second-brain",
+              "url": "https://github.com/huytieu/COG-second-brain",
+              "description": "Self-evolving Obsidian second brain with 49 skills and verification",
+              "repo": "huytieu/COG-second-brain",
               "publisher": "Community",
               "section": "Productivity and Collaboration"
             },
@@ -2611,7 +2764,7 @@
         },
         {
           "section": "Marketing",
-          "skills_count": 87,
+          "skills_count": 94,
           "skills": [
             {
               "id": "A7s-AI/a7s-analytics",
@@ -3037,6 +3190,15 @@
               "section": "Marketing"
             },
             {
+              "id": "Harmix/open-stanley",
+              "name": "open-stanley",
+              "url": "https://github.com/Harmix/open-stanley",
+              "description": "Drafts LinkedIn and X posts in your voice from meetings",
+              "repo": "Harmix/open-stanley",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
               "id": "harshmaur/apify-reddit-scraper",
               "name": "apify-reddit-scraper",
               "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper",
@@ -3100,6 +3262,15 @@
               "section": "Marketing"
             },
             {
+              "id": "kaitoInfra/twitterapi-io",
+              "name": "twitterapi-io",
+              "url": "https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io",
+              "description": "X/Twitter search, profiles, followers, trends and posting, no OAuth",
+              "repo": "kaitoInfra/twitterapi-io",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
               "id": "karero/croftweaver",
               "name": "croftweaver",
               "url": "https://github.com/karero/croftweaver",
@@ -3145,6 +3316,15 @@
               "section": "Marketing"
             },
             {
+              "id": "naheel0/dev-skills",
+              "name": "dev-skills",
+              "url": "https://github.com/naheel0/dev-skills",
+              "description": "Plan, draft, humanize and audit dev.to posts",
+              "repo": "naheel0/dev-skills",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
               "id": "Nanako0129/sepia",
               "name": "sepia",
               "url": "https://github.com/Nanako0129/sepia",
@@ -3168,6 +3348,24 @@
               "url": "https://github.com/open-salesblink/skill/tree/main/skills/cold-email-salesblink",
               "description": "Run cold email sequences and outreach campaigns via SalesBlink",
               "repo": "open-salesblink/skill",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
+              "id": "openclips/skills",
+              "name": "skills",
+              "url": "https://github.com/openclips/skills",
+              "description": "Multi-model video ads, reels, and carousels with Brand Memory",
+              "repo": "openclips/skills",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
+              "id": "ParthJadhav/app-store-screenshots",
+              "name": "app-store-screenshots",
+              "url": "https://github.com/ParthJadhav/app-store-screenshots",
+              "description": "Designs localized App Store and Google Play screenshot sets",
+              "repo": "ParthJadhav/app-store-screenshots",
               "publisher": "Community",
               "section": "Marketing"
             },
@@ -3235,6 +3433,15 @@
               "section": "Marketing"
             },
             {
+              "id": "Sequenzy/sequenzy-email-marketing",
+              "name": "sequenzy-email-marketing",
+              "url": "https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing",
+              "description": "Manage Sequenzy campaigns, sequences, subscribers, and transactional email",
+              "repo": "Sequenzy/skills",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
               "id": "sergebulaev/linkedin-skills",
               "name": "linkedin-skills",
               "url": "https://github.com/sergebulaev/linkedin-skills",
@@ -3256,7 +3463,7 @@
               "id": "shalintripathi/saas-marketing-agents",
               "name": "saas-marketing-agents",
               "url": "https://github.com/shalintripathi/saas-marketing-agents",
-              "description": "B2B SaaS marketing team: 90 agents, one orchestrator",
+              "description": "B2B SaaS marketing team: 97 agents, one orchestrator",
               "repo": "shalintripathi/saas-marketing-agents",
               "publisher": "Community",
               "section": "Marketing"
@@ -3379,6 +3586,15 @@
               "section": "Marketing"
             },
             {
+              "id": "zhouxiaoka/autoclip",
+              "name": "autoclip",
+              "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip",
+              "description": "Cut long videos into vertical short clips locally via CLI/MCP",
+              "repo": "zhouxiaoka/autoclip",
+              "publisher": "Community",
+              "section": "Marketing"
+            },
+            {
               "id": "zhuyansen/backlink-guard",
               "name": "backlink-guard",
               "url": "https://github.com/zhuyansen/backlink-guard",
@@ -3400,7 +3616,7 @@
         },
         {
           "section": "Specialized Domains",
-          "skills_count": 99,
+          "skills_count": 109,
           "skills": [
             {
               "id": "AceDataCloud/fish-audio",
@@ -3475,6 +3691,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "auraflaa/yolf",
+              "name": "yolf",
+              "url": "https://github.com/auraflaa/yolf/tree/main/skills/yolf",
+              "description": "Training-free adaptive small-object detection for high-resolution imagery",
+              "repo": "auraflaa/yolf",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "awesome-aeco/awesome-aeco",
               "name": "awesome-aeco",
               "url": "https://github.com/awesome-aeco/Awesome-AECO/tree/main/skills/awesome-aeco",
@@ -3529,6 +3754,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "chainstacklabs/chainstack",
+              "name": "chainstack",
+              "url": "https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack",
+              "description": "Deploy and manage blockchain nodes across 70+ protocols via MCP",
+              "repo": "chainstacklabs/mcp-server",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "ChatCut-Inc/create-motion-graphics",
               "name": "create-motion-graphics",
               "url": "https://github.com/ChatCut-Inc/agent-plugin/tree/main/codex/skills/create-motion-graphics",
@@ -3547,11 +3781,29 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "coinpaprika/skills",
+              "name": "skills",
+              "url": "https://github.com/coinpaprika/skills",
+              "description": "Crypto market and on-chain DEX data via CoinPaprika and DexPaprika",
+              "repo": "coinpaprika/skills",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "CSS-Electronics/cansub-reverse-engineering",
               "name": "cansub-reverse-engineering",
               "url": "https://github.com/CSS-Electronics/can-bus-reverse-engineering-skills/tree/master/.claude/skills/cansub-reverse-engineering",
               "description": "Reverse engineer CAN bus signals into DBC files",
               "repo": "CSS-Electronics/can-bus-reverse-engineering-skills",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
+              "id": "DannylydST/sorftime-seller-agent",
+              "name": "sorftime-seller-agent",
+              "url": "https://github.com/DannylydST/sorftime-seller-agent",
+              "description": "Product research MCP skill for Amazon, Walmart, TikTok, 1688",
+              "repo": "DannylydST/sorftime-seller-agent",
               "publisher": "Community",
               "section": "Specialized Domains"
             },
@@ -3763,6 +4015,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "Jezue/fitatu-diary",
+              "name": "fitatu-diary",
+              "url": "https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary",
+              "description": "Log meals and check calories in the Fitatu calorie counter",
+              "repo": "Jezue/fitatu_library",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "jgsystemsconsulting/jgs-se-knowledge-packs",
               "name": "jgs-se-knowledge-packs",
               "url": "https://github.com/jgsystemsconsulting/jgs-se-knowledge-packs",
@@ -3804,6 +4065,15 @@
               "url": "https://github.com/Kinprove/genealogy-research-recipes",
               "description": "Fact-checked recipes for DNA evidence and genealogy record searches",
               "repo": "Kinprove/genealogy-research-recipes",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
+              "id": "klingai-tech/skills",
+              "name": "skills",
+              "url": "https://github.com/klingai-tech/skills",
+              "description": "Official Kling AI skills for video, image, and audio generation",
+              "repo": "klingai-tech/skills",
               "publisher": "Community",
               "section": "Specialized Domains"
             },
@@ -3961,6 +4231,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "ocluf/papergarden",
+              "name": "papergarden",
+              "url": "https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden",
+              "description": "Make and print a personalized illustrated book",
+              "repo": "ocluf/papergarden-mcp",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "Optim-Agent/optim-agent",
               "name": "optim-agent",
               "url": "https://github.com/Optim-Agent/optim-agent",
@@ -4047,6 +4326,15 @@
               "url": "https://github.com/pihu26112005/claude-editing-skills/tree/main/skills/169-ai-one-take-ink-story",
               "description": "Ink-wash story reels in one continuous camera move",
               "repo": "pihu26112005/claude-editing-skills",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
+              "id": "PlotPartyAI/screenplay-skills",
+              "name": "screenplay-skills",
+              "url": "https://github.com/PlotPartyAI/screenplay-skills",
+              "description": "AI microdrama script writing and shot breakdown skills",
+              "repo": "PlotPartyAI/screenplay-skills",
               "publisher": "Community",
               "section": "Specialized Domains"
             },
@@ -4195,6 +4483,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "vike-io/vike-data-cli",
+              "name": "vike-data-cli",
+              "url": "https://github.com/vike-io/vike-data-cli",
+              "description": "Hyperliquid, Polymarket, CEX perps and wallet data for agents",
+              "repo": "vike-io/vike-data-cli",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "Vladimir-Human/ru-marketplace-mcp",
               "name": "ru-marketplace-mcp",
               "url": "https://github.com/Vladimir-Human/ru-marketplace-mcp",
@@ -4258,6 +4555,15 @@
               "section": "Specialized Domains"
             },
             {
+              "id": "yuzhang-zhong/roblox-style-video",
+              "name": "roblox-style-video",
+              "url": "https://github.com/yuzhang-zhong/roblox-style-video/tree/main/skills/roblox-style-video",
+              "description": "Plan vertical Roblox shorts and preview character proportions locally",
+              "repo": "yuzhang-zhong/roblox-style-video",
+              "publisher": "Community",
+              "section": "Specialized Domains"
+            },
+            {
               "id": "ZeKaiNie/universal-examprep-skill",
               "name": "universal-examprep-skill",
               "url": "https://github.com/ZeKaiNie/universal-examprep-skill",
@@ -4297,7 +4603,7 @@
         },
         {
           "section": "Context Engineering",
-          "skills_count": 44,
+          "skills_count": 46,
           "skills": [
             {
               "id": "amirkiarafiei/subagent-cli-skills",
@@ -4606,6 +4912,15 @@
               "section": "Context Engineering"
             },
             {
+              "id": "shifulegend/claude-ready",
+              "name": "claude-ready",
+              "url": "https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready",
+              "description": "Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks",
+              "repo": "shifulegend/claude-ready",
+              "publisher": "Community",
+              "section": "Context Engineering"
+            },
+            {
               "id": "stjbrown/agent-knowledge",
               "name": "agent-knowledge",
               "url": "https://github.com/stjbrown/agent-knowledge",
@@ -4638,6 +4953,15 @@
               "url": "https://github.com/tinqiao-oss/engramory",
               "description": "Curated plain-Markdown long-term memory with a size-capped index",
               "repo": "tinqiao-oss/engramory",
+              "publisher": "Community",
+              "section": "Context Engineering"
+            },
+            {
+              "id": "tinyfish-io/use-tinyfish",
+              "name": "use-tinyfish",
+              "url": "https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish",
+              "description": "Search the web, read pages, and automate websites",
+              "repo": "tinyfish-io/tinyfish-cookbook",
               "publisher": "Community",
               "section": "Context Engineering"
             },
@@ -5182,6 +5506,15 @@
       "section": "Productivity and Collaboration"
     },
     {
+      "id": "auraflaa/yolf",
+      "name": "yolf",
+      "url": "https://github.com/auraflaa/yolf/tree/main/skills/yolf",
+      "description": "Training-free adaptive small-object detection for high-resolution imagery",
+      "repo": "auraflaa/yolf",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "aurite-ai/agent-verifier",
       "name": "agent-verifier",
       "url": "https://github.com/Aurite-ai/agent-verifier",
@@ -5317,6 +5650,15 @@
       "section": "Specialized Domains"
     },
     {
+      "id": "bklit/bklit-ui",
+      "name": "bklit-ui",
+      "url": "https://github.com/bklit/bklit-ui/tree/main/skills",
+      "description": "Build, theme and migrate animated React charts with Bklit UI",
+      "repo": "bklit/bklit-ui",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "blader/humanizer",
       "name": "humanizer",
       "url": "https://github.com/blader/humanizer",
@@ -5443,6 +5785,15 @@
       "section": "Development and Testing"
     },
     {
+      "id": "chainstacklabs/chainstack",
+      "name": "chainstack",
+      "url": "https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack",
+      "description": "Deploy and manage blockchain nodes across 70+ protocols via MCP",
+      "repo": "chainstacklabs/mcp-server",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "Charlie85270/Dorothy",
       "name": "Dorothy",
       "url": "https://github.com/Charlie85270/Dorothy",
@@ -5542,6 +5893,15 @@
       "section": "Development and Testing"
     },
     {
+      "id": "coinpaprika/skills",
+      "name": "skills",
+      "url": "https://github.com/coinpaprika/skills",
+      "description": "Crypto market and on-chain DEX data via CoinPaprika and DexPaprika",
+      "repo": "coinpaprika/skills",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "ColinGPT9/clips-kitty",
       "name": "clips-kitty",
       "url": "https://github.com/ColinGPT9/clips-studio/tree/main/skills/clips-kitty",
@@ -5565,6 +5925,15 @@
       "url": "https://github.com/Continuum-AI-Corp/OrcaReplay/tree/main/skills/orca-replay",
       "description": "Answer questions about past agent runs from their recordings",
       "repo": "Continuum-AI-Corp/OrcaReplay",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
+      "id": "Correr-Zhou/code2image-master",
+      "name": "code2image-master",
+      "url": "https://github.com/Correr-Zhou/code2image-master",
+      "description": "Turn prompts into high-quality, editable artwork drawn with code",
+      "repo": "Correr-Zhou/code2image-master",
       "publisher": "Community",
       "section": "Development and Testing"
     },
@@ -5713,6 +6082,15 @@
       "section": "Development and Testing"
     },
     {
+      "id": "DannylydST/sorftime-seller-agent",
+      "name": "sorftime-seller-agent",
+      "url": "https://github.com/DannylydST/sorftime-seller-agent",
+      "description": "Product research MCP skill for Amazon, Walmart, TikTok, 1688",
+      "repo": "DannylydST/sorftime-seller-agent",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "danoszz/penthera",
       "name": "penthera",
       "url": "https://github.com/danoszz/penthera/tree/main/skills/penthera",
@@ -5745,6 +6123,15 @@
       "url": "https://github.com/dembrandt/dembrandt-skills",
       "description": "UX and design system skills: hierarchy, typography, accessibility, interactions",
       "repo": "dembrandt/dembrandt-skills",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
+      "id": "Derrors/iphone-control",
+      "name": "iphone-control",
+      "url": "https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control",
+      "description": "Control real iPhones and iPads over USB or Wi-Fi",
+      "repo": "Derrors/iphone-control",
       "publisher": "Community",
       "section": "Development and Testing"
     },
@@ -6451,6 +6838,15 @@
       "section": "Specialized Domains"
     },
     {
+      "id": "Harmix/open-stanley",
+      "name": "open-stanley",
+      "url": "https://github.com/Harmix/open-stanley",
+      "description": "Drafts LinkedIn and X posts in your voice from meetings",
+      "repo": "Harmix/open-stanley",
+      "publisher": "Community",
+      "section": "Marketing"
+    },
+    {
       "id": "harshmaur/apify-reddit-scraper",
       "name": "apify-reddit-scraper",
       "url": "https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper",
@@ -6499,7 +6895,7 @@
       "id": "hermes-labs-ai/lintlang",
       "name": "lintlang",
       "url": "https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md",
-      "description": "Lint agent instructions for ambiguous tools and missing bounds",
+      "description": "Find conflicting agent instructions and unbounded retries before runtime",
       "repo": "hermes-labs-ai/lintlang",
       "publisher": "Community",
       "section": "Development and Testing"
@@ -6508,7 +6904,7 @@
       "id": "hermes-labs-ai/little-canary",
       "name": "little-canary",
       "url": "https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md",
-      "description": "Screen inbound text with a sacrificial canary",
+      "description": "Screen untrusted text for prompt injection before the primary model",
       "repo": "hermes-labs-ai/little-canary",
       "publisher": "Community",
       "section": "Development and Testing"
@@ -6622,6 +7018,15 @@
       "section": "Context Engineering"
     },
     {
+      "id": "huytieu/COG-second-brain",
+      "name": "COG-second-brain",
+      "url": "https://github.com/huytieu/COG-second-brain",
+      "description": "Self-evolving Obsidian second brain with 49 skills and verification",
+      "repo": "huytieu/COG-second-brain",
+      "publisher": "Community",
+      "section": "Productivity and Collaboration"
+    },
+    {
       "id": "Hyacehila/humanizer-zh-next",
       "name": "humanizer-zh-next",
       "url": "https://github.com/Hyacehila/humanizer-zh-next",
@@ -6730,6 +7135,33 @@
       "section": "Development and Testing"
     },
     {
+      "id": "ivan-magda/mobile-design-skills",
+      "name": "mobile-design-skills",
+      "url": "https://github.com/ivan-magda/mobile-design-skills",
+      "description": "Platform-native iOS and Android UI design that doesn't look AI-generated",
+      "repo": "ivan-magda/mobile-design-skills",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
+      "id": "ivan-magda/swift-security-skill",
+      "name": "swift-security-skill",
+      "url": "https://github.com/ivan-magda/swift-security-skill/tree/main/swift-security-expert",
+      "description": "Keychain, biometrics, CryptoKit and Secure Enclave for Apple platforms",
+      "repo": "ivan-magda/swift-security-skill",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
+      "id": "IvanRublev/qa-signoff",
+      "name": "qa-signoff",
+      "url": "https://github.com/IvanRublev/qa-signoff",
+      "description": "Playwright regression tests for heavy multi-role, multi-device web apps",
+      "repo": "IvanRublev/qa-signoff",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "izzzzzi/assh",
       "name": "assh",
       "url": "https://github.com/izzzzzi/agent-assh/tree/main/skills/assh",
@@ -6773,6 +7205,15 @@
       "repo": "JerryLiu369/agent-web-search",
       "publisher": "Community",
       "section": "Development and Testing"
+    },
+    {
+      "id": "Jezue/fitatu-diary",
+      "name": "fitatu-diary",
+      "url": "https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary",
+      "description": "Log meals and check calories in the Fitatu calorie counter",
+      "repo": "Jezue/fitatu_library",
+      "publisher": "Community",
+      "section": "Specialized Domains"
     },
     {
       "id": "jgsystemsconsulting/jgs-se-knowledge-packs",
@@ -6838,6 +7279,15 @@
       "section": "Context Engineering"
     },
     {
+      "id": "kaitoInfra/twitterapi-io",
+      "name": "twitterapi-io",
+      "url": "https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io",
+      "description": "X/Twitter search, profiles, followers, trends and posting, no OAuth",
+      "repo": "kaitoInfra/twitterapi-io",
+      "publisher": "Community",
+      "section": "Marketing"
+    },
+    {
       "id": "KalarisLabs/research-agent-skills",
       "name": "research-agent-skills",
       "url": "https://github.com/KalarisLabs/research-agent-skills",
@@ -6901,11 +7351,11 @@
       "section": "Productivity and Collaboration"
     },
     {
-      "id": "khasky/awesome-agent-skills",
-      "name": "awesome-agent-skills",
-      "url": "https://github.com/khasky/awesome-agent-skills",
+      "id": "khasky/agent-skills",
+      "name": "agent-skills",
+      "url": "https://github.com/khasky/agent-skills",
       "description": "50 skills for code review, audits, testing, debugging and git",
-      "repo": "khasky/awesome-agent-skills",
+      "repo": "khasky/agent-skills",
       "publisher": "Community",
       "section": "Development and Testing"
     },
@@ -6955,6 +7405,15 @@
       "section": "Productivity and Collaboration"
     },
     {
+      "id": "klingai-tech/skills",
+      "name": "skills",
+      "url": "https://github.com/klingai-tech/skills",
+      "description": "Official Kling AI skills for video, image, and audio generation",
+      "repo": "klingai-tech/skills",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "kochetkov-ma/brewpage-publish",
       "name": "brewpage-publish",
       "url": "https://github.com/kochetkov-ma/claude-brewcode/tree/main/skills/brewpage-publish",
@@ -6980,6 +7439,15 @@
       "repo": "komako-workshop/digital-oracle",
       "publisher": "Community",
       "section": "Specialized Domains"
+    },
+    {
+      "id": "komako-workshop/find-design-skills",
+      "name": "find-design-skills",
+      "url": "https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills",
+      "description": "Search and compare 800+ tested open-source design skills",
+      "repo": "komako-workshop/awesome-tested-design-skills",
+      "publisher": "Community",
+      "section": "Development and Testing"
     },
     {
       "id": "komako-workshop/stringers",
@@ -7162,11 +7630,29 @@
       "section": "Development and Testing"
     },
     {
+      "id": "LumioGames/vibe-game-publishing",
+      "name": "vibe-game-publishing",
+      "url": "https://github.com/LumioGames/vibe-game-publishing",
+      "description": "Plan indie game launches across 20 global platforms",
+      "repo": "LumioGames/vibe-game-publishing",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "lusor-ai/skills",
       "name": "skills",
       "url": "https://github.com/lusor-ai/lusor/tree/main/skills",
       "description": "Phone app skills for agents on real iPhone and Android",
       "repo": "lusor-ai/lusor",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
+      "id": "magicuidesign/magic-ui",
+      "name": "magic-ui",
+      "url": "https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui",
+      "description": "Build animated React and Tailwind UIs with Magic UI",
+      "repo": "magicuidesign/magicui",
       "publisher": "Community",
       "section": "Development and Testing"
     },
@@ -7304,6 +7790,15 @@
       "repo": "meodai/skill.color-expert",
       "publisher": "Community",
       "section": "Specialized Domains"
+    },
+    {
+      "id": "meta-quest/agentic-tools",
+      "name": "agentic-tools",
+      "url": "https://github.com/meta-quest/agentic-tools",
+      "description": "44 Meta Quest and Horizon OS skills with metavr CLI",
+      "repo": "meta-quest/agentic-tools",
+      "publisher": "Community",
+      "section": "Development and Testing"
     },
     {
       "id": "metalbear-co/skills",
@@ -7581,6 +8076,15 @@
       "url": "https://github.com/nagameTW/formosa-humanizer",
       "description": "Removes AI-writing markers from Taiwan Traditional Chinese text",
       "repo": "nagameTW/formosa-humanizer",
+      "publisher": "Community",
+      "section": "Marketing"
+    },
+    {
+      "id": "naheel0/dev-skills",
+      "name": "dev-skills",
+      "url": "https://github.com/naheel0/dev-skills",
+      "description": "Plan, draft, humanize and audit dev.to posts",
+      "repo": "naheel0/dev-skills",
       "publisher": "Community",
       "section": "Marketing"
     },
@@ -7927,6 +8431,15 @@
       "section": "Development and Testing"
     },
     {
+      "id": "ocluf/papergarden",
+      "name": "papergarden",
+      "url": "https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden",
+      "description": "Make and print a personalized illustrated book",
+      "repo": "ocluf/papergarden-mcp",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "off-grid-ai/skills",
       "name": "skills",
       "url": "https://github.com/off-grid-ai/skills",
@@ -8033,6 +8546,15 @@
       "repo": "openaccountants/openaccountants",
       "publisher": "Community",
       "section": "Productivity and Collaboration"
+    },
+    {
+      "id": "openclips/skills",
+      "name": "skills",
+      "url": "https://github.com/openclips/skills",
+      "description": "Multi-model video ads, reels, and carousels with Brand Memory",
+      "repo": "openclips/skills",
+      "publisher": "Community",
+      "section": "Marketing"
     },
     {
       "id": "openqodex/openqodex",
@@ -8143,6 +8665,24 @@
       "section": "Productivity and Collaboration"
     },
     {
+      "id": "ParthJadhav/app-store-screenshots",
+      "name": "app-store-screenshots",
+      "url": "https://github.com/ParthJadhav/app-store-screenshots",
+      "description": "Designs localized App Store and Google Play screenshot sets",
+      "repo": "ParthJadhav/app-store-screenshots",
+      "publisher": "Community",
+      "section": "Marketing"
+    },
+    {
+      "id": "ParthJadhav/ios-marketing-capture",
+      "name": "ios-marketing-capture",
+      "url": "https://github.com/ParthJadhav/ios-marketing-capture",
+      "description": "Captures localized SwiftUI screenshots with seeded demo data",
+      "repo": "ParthJadhav/ios-marketing-capture",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "pashov/skills",
       "name": "skills",
       "url": "https://github.com/pashov/skills",
@@ -8213,6 +8753,15 @@
       "repo": "PleasePrompto/notebooklm-skill",
       "publisher": "Community",
       "section": "Productivity and Collaboration"
+    },
+    {
+      "id": "PlotPartyAI/screenplay-skills",
+      "name": "screenplay-skills",
+      "url": "https://github.com/PlotPartyAI/screenplay-skills",
+      "description": "AI microdrama script writing and shot breakdown skills",
+      "repo": "PlotPartyAI/screenplay-skills",
+      "publisher": "Community",
+      "section": "Specialized Domains"
     },
     {
       "id": "PopostAI/popost",
@@ -8314,6 +8863,15 @@
       "section": "Context Engineering"
     },
     {
+      "id": "Qovery/qovery-skills",
+      "name": "qovery-skills",
+      "url": "https://github.com/Qovery/qovery-skills",
+      "description": "Deploy and troubleshoot Kubernetes apps in your cloud with Qovery",
+      "repo": "Qovery/qovery-skills",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "radres/call-me",
       "name": "call-me",
       "url": "https://github.com/radres/call-me/tree/main/skill",
@@ -8368,6 +8926,15 @@
       "section": "Development and Testing"
     },
     {
+      "id": "RaphaelAI-OpenLab/og-social-card-audit",
+      "name": "og-social-card-audit",
+      "url": "https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit",
+      "description": "Audit OpenGraph and Twitter cards, favicons and LCP images offline",
+      "repo": "RaphaelAI-OpenLab/raphael-agent-skills",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "rebelytics/task-observer",
       "name": "task-observer",
       "url": "https://github.com/rebelytics/one-skill-to-rule-them-all",
@@ -8411,6 +8978,15 @@
       "repo": "ReScienceLab/opc-skills",
       "publisher": "Community",
       "section": "Productivity and Collaboration"
+    },
+    {
+      "id": "revylai/revyl-cli",
+      "name": "revyl-cli",
+      "url": "https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli",
+      "description": "Run and verify apps on cloud iOS and Android devices",
+      "repo": "RevylAI/revyl-cli",
+      "publisher": "Community",
+      "section": "Development and Testing"
     },
     {
       "id": "rhiever/evident-charts",
@@ -8656,6 +9232,15 @@
       "section": "Productivity and Collaboration"
     },
     {
+      "id": "Sequenzy/sequenzy-email-marketing",
+      "name": "sequenzy-email-marketing",
+      "url": "https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing",
+      "description": "Manage Sequenzy campaigns, sequences, subscribers, and transactional email",
+      "repo": "Sequenzy/skills",
+      "publisher": "Community",
+      "section": "Marketing"
+    },
+    {
       "id": "sergebulaev/linkedin-skills",
       "name": "linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
@@ -8686,10 +9271,19 @@
       "id": "shalintripathi/saas-marketing-agents",
       "name": "saas-marketing-agents",
       "url": "https://github.com/shalintripathi/saas-marketing-agents",
-      "description": "B2B SaaS marketing team: 90 agents, one orchestrator",
+      "description": "B2B SaaS marketing team: 97 agents, one orchestrator",
       "repo": "shalintripathi/saas-marketing-agents",
       "publisher": "Community",
       "section": "Marketing"
+    },
+    {
+      "id": "shifulegend/claude-ready",
+      "name": "claude-ready",
+      "url": "https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready",
+      "description": "Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks",
+      "repo": "shifulegend/claude-ready",
+      "publisher": "Community",
+      "section": "Context Engineering"
     },
     {
       "id": "shouldnotappearcalm/a-share-skill",
@@ -9025,6 +9619,15 @@
       "section": "Context Engineering"
     },
     {
+      "id": "tinyfish-io/use-tinyfish",
+      "name": "use-tinyfish",
+      "url": "https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish",
+      "description": "Search the web, read pages, and automate websites",
+      "repo": "tinyfish-io/tinyfish-cookbook",
+      "publisher": "Community",
+      "section": "Context Engineering"
+    },
+    {
       "id": "tjboudreaux/cc-thinking-skills",
       "name": "cc-thinking-skills",
       "url": "https://github.com/tjboudreaux/cc-thinking-skills",
@@ -9196,6 +9799,15 @@
       "section": "Specialized Domains"
     },
     {
+      "id": "vike-io/vike-data-cli",
+      "name": "vike-data-cli",
+      "url": "https://github.com/vike-io/vike-data-cli",
+      "description": "Hyperliquid, Polymarket, CEX perps and wallet data for agents",
+      "repo": "vike-io/vike-data-cli",
+      "publisher": "Community",
+      "section": "Specialized Domains"
+    },
+    {
       "id": "Virlo-AI/openshortform",
       "name": "openshortform",
       "url": "https://github.com/Virlo-AI/openshortform",
@@ -9302,6 +9914,15 @@
       "repo": "watchingyourback1/ai-video-pricing-index",
       "publisher": "Community",
       "section": "Specialized Domains"
+    },
+    {
+      "id": "websanya/drawio-diagrams",
+      "name": "drawio-diagrams",
+      "url": "https://github.com/websanya/drawio-diagrams",
+      "description": "Editable .drawio diagrams with orthogonal routing and native export",
+      "repo": "websanya/drawio-diagrams",
+      "publisher": "Community",
+      "section": "Development and Testing"
     },
     {
       "id": "wedsamuel1230/embedded-engineering-skills",
@@ -9430,6 +10051,15 @@
       "section": "Marketing"
     },
     {
+      "id": "yinnho/diting",
+      "name": "diting",
+      "url": "https://github.com/yinnho/diting",
+      "description": "Rust web engine for agents: rendering, search, extraction, no Chromium",
+      "repo": "yinnho/diting",
+      "publisher": "Community",
+      "section": "Development and Testing"
+    },
+    {
       "id": "ysskrishna/ai-agent-skills",
       "name": "ai-agent-skills",
       "url": "https://github.com/ysskrishna/ai-agent-skills",
@@ -9446,6 +10076,15 @@
       "repo": "yuwen-cool/yuwen-publish-precheck",
       "publisher": "Community",
       "section": "Marketing"
+    },
+    {
+      "id": "yuzhang-zhong/roblox-style-video",
+      "name": "roblox-style-video",
+      "url": "https://github.com/yuzhang-zhong/roblox-style-video/tree/main/skills/roblox-style-video",
+      "description": "Plan vertical Roblox shorts and preview character proportions locally",
+      "repo": "yuzhang-zhong/roblox-style-video",
+      "publisher": "Community",
+      "section": "Specialized Domains"
     },
     {
       "id": "zapier/zapier-mcp",
@@ -9491,6 +10130,15 @@
       "repo": "ZhangHanDong/makepad-skills",
       "publisher": "Community",
       "section": "Development and Testing"
+    },
+    {
+      "id": "zhouxiaoka/autoclip",
+      "name": "autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip",
+      "description": "Cut long videos into vertical short clips locally via CLI/MCP",
+      "repo": "zhouxiaoka/autoclip",
+      "publisher": "Community",
+      "section": "Marketing"
     },
     {
       "id": "ZhuLinsen/alphasift",

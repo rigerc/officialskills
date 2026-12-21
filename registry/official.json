@@ -1,11 +1,11 @@
 {
   "meta": {
-    "fetched_at": "2026-12-19T11:14:50Z",
+    "fetched_at": "2026-12-21T13:50:32Z",
     "source": "https://raw.githubusercontent.com/VoltAgent/awesome-agent-skills/main/README.md",
-    "total_skills": 875,
+    "total_skills": 880,
     "total_publishers": 62,
     "total_categories": 7,
-    "total_official": 875,
+    "total_official": 880,
     "total_community": 0
   },
   "publishers": [
@@ -925,11 +925,11 @@
     {
       "name": "ClickHouse",
       "type": "official",
-      "skills_count": 6,
+      "skills_count": 8,
       "skills": [
         {
           "section": "Official",
-          "skills_count": 6,
+          "skills_count": 8,
           "skills": [
             {
               "id": "clickhouse/chdb-datastore",
@@ -982,6 +982,24 @@
               "url": "https://github.com/clickhouse/agent-skills/tree/main/skills/clickhousectl-local-dev",
               "description": "Spin up a local ClickHouse development environment from zero with clickhousectl",
               "repo": "clickhouse/agent-skills",
+              "publisher": "ClickHouse",
+              "section": "Official"
+            },
+            {
+              "id": "clickhouse/loom-code",
+              "name": "loom-code",
+              "url": "https://github.com/ClickHouse/loom/tree/main/skills/loom-code",
+              "description": "Look up code in a ClickHouse Loom index before grepping",
+              "repo": "ClickHouse/loom",
+              "publisher": "ClickHouse",
+              "section": "Official"
+            },
+            {
+              "id": "clickhouse/loom-memory",
+              "name": "loom-memory",
+              "url": "https://github.com/ClickHouse/loom/tree/main/skills/loom-memory",
+              "description": "Save and recall ClickHouse Loom memories linked to your code",
+              "repo": "ClickHouse/loom",
               "publisher": "ClickHouse",
               "section": "Official"
             }
@@ -7683,12 +7701,21 @@
     {
       "name": "TestMu AI",
       "type": "official",
-      "skills_count": 49,
+      "skills_count": 52,
       "skills": [
         {
           "section": "Official",
-          "skills_count": 49,
+          "skills_count": 52,
           "skills": [
+            {
+              "id": "testmu-ai/accessibility-skill",
+              "name": "accessibility-skill",
+              "url": "https://github.com/LambdaTest/agent-skills/tree/main/accessibility-skill",
+              "description": "Add WCAG accessibility scans to Selenium, Playwright and Cypress tests",
+              "repo": "LambdaTest/agent-skills",
+              "publisher": "TestMu AI",
+              "section": "Official"
+            },
             {
               "id": "testmu-ai/api-skill",
               "name": "api-skill",
@@ -7776,6 +7803,15 @@
               "url": "https://github.com/LambdaTest/agent-skills/tree/main/detox-skill",
               "description": "Generate Detox gray-box E2E tests for React Native apps in JavaScript",
               "repo": "LambdaTest/agent-skills",
+              "publisher": "TestMu AI",
+              "section": "Official"
+            },
+            {
+              "id": "testmu-ai/embody",
+              "name": "embody",
+              "url": "https://github.com/LambdaTest/embody/tree/main/.agents/skills/embody",
+              "description": "Lease real phones, Macs and Linux desktops for agents",
+              "repo": "LambdaTest/embody",
               "publisher": "TestMu AI",
               "section": "Official"
             },
@@ -7991,6 +8027,15 @@
               "name": "robot-framework-skill",
               "url": "https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill",
               "description": "Generate Robot Framework keyword-driven tests in Python",
+              "repo": "LambdaTest/agent-skills",
+              "publisher": "TestMu AI",
+              "section": "Official"
+            },
+            {
+              "id": "testmu-ai/rook-skill",
+              "name": "rook-skill",
+              "url": "https://github.com/LambdaTest/agent-skills/tree/main/rook-skill",
+              "description": "Test, evaluate and red-team AI agents with Rook CLI",
               "repo": "LambdaTest/agent-skills",
               "publisher": "TestMu AI",
               "section": "Official"
@@ -9556,6 +9601,24 @@
       "url": "https://github.com/clickhouse/agent-skills/tree/main/skills/clickhousectl-local-dev",
       "description": "Spin up a local ClickHouse development environment from zero with clickhousectl",
       "repo": "clickhouse/agent-skills",
+      "publisher": "ClickHouse",
+      "section": "Official"
+    },
+    {
+      "id": "clickhouse/loom-code",
+      "name": "loom-code",
+      "url": "https://github.com/ClickHouse/loom/tree/main/skills/loom-code",
+      "description": "Look up code in a ClickHouse Loom index before grepping",
+      "repo": "ClickHouse/loom",
+      "publisher": "ClickHouse",
+      "section": "Official"
+    },
+    {
+      "id": "clickhouse/loom-memory",
+      "name": "loom-memory",
+      "url": "https://github.com/ClickHouse/loom/tree/main/skills/loom-memory",
+      "description": "Save and recall ClickHouse Loom memories linked to your code",
+      "repo": "ClickHouse/loom",
       "publisher": "ClickHouse",
       "section": "Official"
     },
@@ -15662,6 +15725,15 @@
       "section": "Official"
     },
     {
+      "id": "testmu-ai/accessibility-skill",
+      "name": "accessibility-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/accessibility-skill",
+      "description": "Add WCAG accessibility scans to Selenium, Playwright and Cypress tests",
+      "repo": "LambdaTest/agent-skills",
+      "publisher": "TestMu AI",
+      "section": "Official"
+    },
+    {
       "id": "testmu-ai/api-skill",
       "name": "api-skill",
       "url": "https://github.com/LambdaTest/agent-skills/tree/main/api-skill",
@@ -15748,6 +15820,15 @@
       "url": "https://github.com/LambdaTest/agent-skills/tree/main/detox-skill",
       "description": "Generate Detox gray-box E2E tests for React Native apps in JavaScript",
       "repo": "LambdaTest/agent-skills",
+      "publisher": "TestMu AI",
+      "section": "Official"
+    },
+    {
+      "id": "testmu-ai/embody",
+      "name": "embody",
+      "url": "https://github.com/LambdaTest/embody/tree/main/.agents/skills/embody",
+      "description": "Lease real phones, Macs and Linux desktops for agents",
+      "repo": "LambdaTest/embody",
       "publisher": "TestMu AI",
       "section": "Official"
     },
@@ -15963,6 +16044,15 @@
       "name": "robot-framework-skill",
       "url": "https://github.com/LambdaTest/agent-skills/tree/main/robot-framework-skill",
       "description": "Generate Robot Framework keyword-driven tests in Python",
+      "repo": "LambdaTest/agent-skills",
+      "publisher": "TestMu AI",
+      "section": "Official"
+    },
+    {
+      "id": "testmu-ai/rook-skill",
+      "name": "rook-skill",
+      "url": "https://github.com/LambdaTest/agent-skills/tree/main/rook-skill",
+      "description": "Test, evaluate and red-team AI agents with Rook CLI",
       "repo": "LambdaTest/agent-skills",
       "publisher": "TestMu AI",
       "section": "Official"
